@@ -1,0 +1,29 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境（你项目里的 ll_env 有 6000+ 文件，必须排除）
+ll_env/
+.venv/
+venv/
+
+# Django 本地数据库与日志
+db.sqlite3
+db.sqlite3-journal
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
+.workbuddy/
+
+# 本地私有文档，不公开
+个人总结.md
+Django开发流程学习笔记.md
+
